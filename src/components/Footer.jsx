@@ -51,12 +51,12 @@ export default function Footer() {
         {/* Contact */}
         <address className="flex flex-col items-center md:items-end gap-3 text-slate-300 text-sm not-italic">
           {/* ✅ First Phone Number */}
-          <a href="tel:+919913982835" aria-label="Call Himalyan Trails" className="flex items-center gap-2 hover:scale-105 hover:text-amber-400 transition">
+          <a href="tel:+918160907803" aria-label="Call Himalyan Trails" className="flex items-center gap-2 hover:scale-105 hover:text-amber-400 transition">
             <FaPhone className="text-amber-400" aria-hidden="true" />
             +91 99139 82835
           </a>
           {/* ✅ Second Phone Number */}
-          <a href="tel:+918160907803" aria-label="Call Himalyan Trails" className="flex items-center gap-2 hover:scale-105 hover:text-amber-400 transition">
+          <a href="tel:+919913982835" aria-label="Call Himalyan Trails" className="flex items-center gap-2 hover:scale-105 hover:text-amber-400 transition">
             <FaPhone className="text-amber-400" aria-hidden="true" />
             +91 81609 07803
           </a>
