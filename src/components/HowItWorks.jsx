@@ -14,7 +14,7 @@ const steps = [
   {
     icon: <FaMapMarkedAlt size={42} className="text-amber-400 drop-shadow-glow" aria-hidden="true" />,
     title: "Choose Your Trek",
-    description: "Explore our curated Himalayan treks like Nag Tibba, Gangotri, Kedarnath, and more with Himalyan Trails.",
+    description: "Explore our curated Himalayan treks like Nag Tibba, Ghorapa, Kedarnath, and more with Himalyan Trails.",
   },
   {
     icon: <FaCalendarAlt size={42} className="text-amber-400 drop-shadow-glow" aria-hidden="true" />,
@@ -81,7 +81,7 @@ export default function HowItWorks() {
         </motion.h2>
 
         <p className="text-center text-slate-300 mb-12 max-w-2xl mx-auto">
-          Booking your Himalayan adventure with <strong>Himalyan Trails</strong> is simple and hassle-free. Follow these 4 steps to secure your spot for treks like Nag Tibba, Gangotri, Kedarnath, and more.
+          Booking your Himalayan adventure with <strong>Himalyan Trails</strong> is simple and hassle-free. Follow these 4 steps to secure your spot for treks like Nag Tibba, Ghorapa, Kedarnath, and more.
         </p>
 
         <div className="grid gap-8 md:grid-cols-4">

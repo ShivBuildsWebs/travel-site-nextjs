@@ -4,19 +4,43 @@ import PhotoGallery from "@/components/PhotoGallery";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: 'Photo Gallery | Himalayan Trails',
-  description: 'Explore stunning photos from our Himalayan treks. See real images from Nag Tibba, Gangotri, and other beautiful locations in Uttarakhand, captured by our trekkers and guides.',
+  title: "Himalayan Trek Photo Gallery | Real Images from Uttarakhand Adventures | Himalyan Trails",
+  description: "Explore breathtaking photos from real Himalayan treks in Uttarakhand. See Nag Tibba, Ghorapa, Bandarpoonch mountain views, forest trails, wildlife, starry campsites & group moments from our 325+ trekkers.",
+  keywords: "Himalayan trek photos, Nag Tibba images, Uttarakhand nature, trek gallery, mountain photography, camping photos, hiking pictures, Himalayan peaks, adventure photography",
+  authors: [{ name: "Himalyan Trails" }],
+  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   alternates: {
     canonical: 'https://himalyantrails.com/gallery',
   },
+  openGraph: {
+    title: "Himalayan Trek Photo Gallery | Real Images from 325+ Trekkers",
+    description: "Stunning real photos from Himalayan treks in Uttarakhand - mountains, forests, wildlife, campsites & group adventures.",
+    url: "https://himalyantrails.com/gallery",
+    type: "website",
+    images: [{ url: "https://himalyantrails.com/gallery/13.jpg", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Trek Photo Gallery - Real Himalayan Adventures",
+    description: "See real moments from 325+ trekkers. Stunning peaks, forests, wildlife & group experiences.",
+    image: "https://himalyantrails.com/gallery/13.jpg"
+  }
 };
 
 const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "ImageGallery",
-    "name": "Himalayan Trails Trekking Photo Gallery",
-    "description": "A collection of high-resolution photos from various Himalayan treks organized by Himalayan Trails.",
-    "url": "https://himalyantrails.com/gallery",
+    "@type": "CollectionPage",
+    "@id": "https://himalyantrails.com/gallery",
+    name: "Himalayan Trek Photo Gallery",
+    description: metadata.description,
+    url: "https://himalyantrails.com/gallery",
+    isPartOf: { "@type": "Website", "@id": "https://himalyantrails.com" },
+    image: "https://himalyantrails.com/gallery/13.jpg",
+    creator: {
+      "@type": "Organization",
+      name: "Himalyan Trails",
+      url: "https://himalyantrails.com"
+    }
 };
 
 const galleryImages = [

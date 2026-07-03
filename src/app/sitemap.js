@@ -3,23 +3,51 @@
 export default function sitemap() {
   const siteUrl = 'https://himalyantrails.com';
 
-  // List all the static pages on your site
+  // List all static pages with priority and change frequency
   const routes = [
-    '/',
-    '/gallery',
-    '/accommodations',
-    '/terms',
-    '/privacy-policy',
-    '/treks/uttarkashi-to-nag-tibba',
-    '/treks/uttarkashi-to-gangotri',
+    {
+      url: `${siteUrl}/`,
+      lastModified: new Date(),
+      changeFrequency: 'daily',
+      priority: 1.0,
+    },
+    {
+      url: `${siteUrl}/treks/ontar-to-nag-tibba`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
+      url: `${siteUrl}/treks/ontar-to-ghorapa`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
+      url: `${siteUrl}/gallery`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${siteUrl}/accommodations`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${siteUrl}/terms`,
+      lastModified: new Date(),
+      changeFrequency: 'yearly',
+      priority: 0.6,
+    },
+    {
+      url: `${siteUrl}/privacy-policy`,
+      lastModified: new Date(),
+      changeFrequency: 'yearly',
+      priority: 0.6,
+    },
   ];
 
-  const routeEntries = routes.map((route) => ({
-    url: `${siteUrl}${route}`,
-    lastModified: new Date(),
-  }));
-
-  // You can add more dynamic entries here later, for example, from a blog
-  
-  return [...routeEntries];
+  return routes;
 }

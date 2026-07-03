@@ -1,17 +1,15 @@
-// src/components/WhatWeOffer.jsx
 "use client";
 
 import { motion } from "framer-motion";
-import Link from 'next/link';
+import Link from "next/link";
 import { FaHome, FaUtensils, FaHiking, FaHorse, FaMountain, FaUserFriends } from "react-icons/fa";
 
 const features = [
   {
     icon: <FaHome size={42} className="text-amber-400 drop-shadow-glow" />,
     title: "Comfortable Mountain Stays",
-    description: "Experience Himalyan hospitality with cozy lodges, well-equipped tents, and all essentials for ultimate rest after your Himalayan adventure.",
-    // ✅ This tells our code to add the button
-    hasGalleryLink: true, 
+    description: "Experience Himalayan hospitality with cozy lodges, well-equipped tents, and all essentials for ultimate rest after your Himalayan adventure.",
+    hasGalleryLink: true,
   },
   {
     icon: <FaUtensils size={42} className="text-amber-400 drop-shadow-glow" />,
@@ -55,10 +53,9 @@ export default function WhatWeOffer() {
               <h3 className="text-xl font-semibold text-slate-100">{feature.title}</h3>
               <p className="mt-3 text-slate-300 text-base flex-grow">{feature.description}</p>
               
-              {/* ✅ This button now links to your new /accommodations page */}
               {feature.hasGalleryLink && (
-                <Link href="/accommodations" className="mt-4 inline-block bg-amber-500/80 hover:bg-amber-500 text-white font-semibold py-2 px-4 rounded shadow transition text-sm">
-                    View Room & Tent Photos
+                <Link href="/accommodations" className="mt-4 inline-flex items-center justify-center bg-amber-500/80 hover:bg-amber-500 text-white font-semibold py-2 px-4 rounded shadow transition text-sm">
+                  View Room & Tent Photos
                 </Link>
               )}
             </motion.div>

@@ -1,9 +1,9 @@
-"use client"; // because we use framer-motion animations
+"use client";
 
 import { motion } from "framer-motion";
-import Head from "next/head"; // use Next's head API
+import Head from "next/head";
+import Image from "next/image";
 
-// JSON-LD for Organization and Website structured data
 const StructuredData = () => {
   const jsonLd = {
     "@context": "https://schema.org",
@@ -42,7 +42,6 @@ const StructuredData = () => {
 export default function Hero() {
   return (
     <>
-      {/* ✅ SEO Meta Tags using Next.js <Head> */}
       <Head>
         <title>
           Himalyan Trails | Best Trekking in Uttarakhand & Himalayan Treks
@@ -53,7 +52,7 @@ export default function Hero() {
         />
         <meta
           name="keywords"
-          content="Himalyan Trails, Uttarakhand treks, Nag Tibba trek, Kedarnath trek, Valley of Flowers trek, Gangotri trek, Himalayan trekking tours, trekking in India, adventure trekking Uttarakhand"
+          content="Himalyan Trails, Uttarakhand treks, Nag Tibba trek, Ghorapa trek, Ontar treks, Kedarnath trek, Valley of Flowers trek, Himalayan trekking tours, trekking in India, adventure trekking Uttarakhand"
         />
         <link rel="canonical" href="https://himalyantrails.com/" />
 
@@ -81,7 +80,7 @@ export default function Hero() {
         />
         <meta
           name="twitter:description"
-          content="Join Himalyan Trails for Nag Tibba, Kedarnath, Valley of Flowers, and Gangotri treks in Uttarakhand. Trusted trekking partner since 2021."
+          content="Join Himalyan Trails for Nag Tibba, Ghorapa, Kedarnath, and Valley of Flowers treks in Uttarakhand. Trusted trekking partner since 2021."
         />
         <meta
           name="twitter:image"
@@ -89,10 +88,8 @@ export default function Hero() {
         />
       </Head>
 
-      {/* ✅ JSON-LD structured data */}
       <StructuredData />
 
-      {/* HERO UI */}
       <header
         id="hero"
         className="relative w-full h-screen overflow-hidden"
@@ -101,7 +98,6 @@ export default function Hero() {
       >
         <div className="absolute inset-0 bg-black/20" aria-hidden="true" />
 
-        {/* Logo Badge */}
         <motion.div
           role="img"
           aria-label="Himalyan Trails Logo"
@@ -110,18 +106,19 @@ export default function Hero() {
           transition={{ delay: 1, duration: 1 }}
           className="absolute top-6 left-6 bg-white/10 backdrop-blur-md border border-white/20 text-white font-semibold px-3 py-2 rounded-full flex items-center gap-2 shadow-xl"
         >
-          <img
+          <Image
             src="/HimalyanTrailsLogo.png"
             alt="Himalyan Trails official logo"
+            width={80}
+            height={80}
             className="w-20 h-20"
-            loading="lazy"
+            priority={false}
           />
           <span className="text-sm md:text-base whitespace-nowrap">
             Himalyan Trails
           </span>
         </motion.div>
 
-        {/* Main Content */}
         <div
           className="relative z-10 flex flex-col items-center justify-center h-full text-center text-white px-4"
           role="region"
@@ -145,7 +142,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3, duration: 1 }}
           >
-            Himalyan Trails — Discover the Beauty of Uttarakhand Treks
+            Himalyan Trails — Discover the Beauty of Uttarakhand
           </motion.h1>
 
           <motion.p
@@ -154,7 +151,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6, duration: 1 }}
           >
-            Explore Nag Tibba, Kedarnath, Valley of Flowers, and Gangotri treks
+            Explore Nag Tibba, Ghorapa, Kedarnath, and Valley of Flowers treks
             with Himalyan Trails. Expert local guides, authentic Himalayan
             experiences, and unforgettable journeys await you.
           </motion.p>
@@ -169,14 +166,14 @@ export default function Hero() {
             <a
               href="#treks"
               title="Explore our Uttarakhand trekking packages"
-              className="inline-block bg-amber-500 hover:bg-amber-600 text-black font-semibold py-3 px-6 rounded-lg shadow-lg transition"
+              className="inline-block bg-amber-500 hover:bg-amber-600 text-black font-semibold py-3 px-6 rounded-lg shadow-lg transition duration-300"
             >
               Explore Our Treks
             </a>
             <a
               href="#booking"
               title="Book your Himalyan Trails trek today"
-              className="inline-block border border-white hover:bg-white hover:text-black font-semibold py-3 px-6 rounded-lg shadow-lg transition"
+              className="inline-block border border-white hover:bg-white hover:text-black font-semibold py-3 px-6 rounded-lg shadow-lg transition duration-300"
               rel="noopener noreferrer"
             >
               Start Planning

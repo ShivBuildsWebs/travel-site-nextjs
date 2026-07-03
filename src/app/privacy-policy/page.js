@@ -3,31 +3,51 @@
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: 'Privacy Policy | Himalyan Trails',
-  description: 'Read the comprehensive Privacy Policy of Himalayan Trails. Understand how your data is collected, stored, and protected while booking Himalayan treks in Uttarakhand.',
+  title: 'Privacy Policy | Data Protection & Your Information Security | Himalyan Trails',
+  description: 'Himalyan Trails Privacy Policy: How we collect, protect & use your personal data for trekking services. GDPR compliant. Your data security is our priority.',
+  keywords: 'privacy policy, data protection, GDPR, information security, personal data, cookie policy, trekking safety',
+  robots: "index, follow, noarchive",
   alternates: {
     canonical: 'https://himalyantrails.com/privacy-policy',
   },
   openGraph: {
     title: 'Privacy Policy | Himalyan Trails',
-    description: 'Our commitment to your privacy. Learn how Himalayan Trails handles your data for trekking services in Uttarakhand.',
-    url: 'https://himalyantrails.com/privacy-policy',
-    type: 'website',
-    images: [{ url: 'https://himalyantrails.com/images/og-privacy.jpg', alt: 'A lock icon symbolizing data privacy for Himalayan Trails.' }],
+    description: 'Your data is protected. Learn how Himalyan Trails secures your personal information.',
+    url: "https://himalyantrails.com/privacy-policy",
+    type: "website",
   },
+  twitter: {
+    card: "summary",
+    title: "Privacy Policy - Himalyan Trails",
+    description: "Secure & GDPR compliant data protection for your trekking experience."
+  }
 };
 
 const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Himalyan Trails Privacy Policy",
-    "description": "Official Privacy Policy for Himalyan Trails trekking services.",
-    "url": "https://himalyantrails.com/privacy-policy",
-    "dateModified": new Date().toISOString(),
-    "publisher": {
+    "@id": "https://himalyantrails.com/privacy-policy",
+    name: "Himalyan Trails Privacy Policy",
+    description: metadata.description,
+    url: "https://himalyantrails.com/privacy-policy",
+    isPartOf: { "@type": "Website", "@id": "https://himalyantrails.com" },
+    publisher: {
       "@type": "Organization",
-      "name": "Himalyan Trails",
-      "url": "https://himalyantrails.com",
+      name: "Himalyan Trails",
+      url: "https://himalyantrails.com",
+      logo: "https://himalyantrails.com/HimalyanTrailsLogo.png"
+    },
+    author: {
+      "@type": "Organization",
+      name: "Himalyan Trails"
+    },
+    mainEntity: {
+      "@type": "Article",
+      headline: "Privacy Policy",
+      description: metadata.description,
+      datePublished: "2024-01-01",
+      dateModified: new Date().toISOString(),
+      author: { "@type": "Organization", name: "Himalyan Trails" }
     }
 };
 

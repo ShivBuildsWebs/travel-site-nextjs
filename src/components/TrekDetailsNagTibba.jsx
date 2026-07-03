@@ -4,7 +4,14 @@
 import { useEffect } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { FaMapMarkerAlt, FaPlusCircle, FaMountain } from "react-icons/fa";
+import { FaMapMarkerAlt, FaPlusCircle, FaMountain, FaTag } from "react-icons/fa";
+
+const formatCurrency = (amount) => new Intl.NumberFormat("en-IN", {
+  style: "currency",
+  currency: "INR",
+  minimumFractionDigits: 0,
+  maximumFractionDigits: 0,
+}).format(amount);
 
 // This component receives all the trek data as props from the page.js file
 export default function TrekDetailsNagTibba({ trekData, highlights, pickupLocations, addOns, witnessItems, includedItems }) {
@@ -40,9 +47,28 @@ export default function TrekDetailsNagTibba({ trekData, highlights, pickupLocati
         ))}
       </section>
 
+      {trekData.pricingCards && (
+        <motion.section initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 1 }} className="max-w-6xl w-full mx-auto mb-16 px-4 text-left">
+          <h2 className="text-3xl md:text-4xl font-semibold text-amber-400 mb-4 flex items-center gap-2"><FaTag /> Pricing</h2>
+          <div className="grid gap-4 md:grid-cols-3">
+            {trekData.pricingCards.map((price) => (
+              <div key={price.label} className="bg-black/40 rounded-xl p-5 text-center shadow-lg">
+                <p className="text-sm font-semibold text-slate-200">{price.label}</p>
+                <p className="text-2xl font-bold text-amber-400 mt-2">
+                  <span className="line-through text-slate-400 mr-2">{formatCurrency(price.original)}</span>
+                  <span>{formatCurrency(price.offer)}</span>
+                </p>
+                <p className="text-sm text-green-400 mt-1">Limited Time Offer</p>
+                <p className="text-sm text-slate-300 mt-1">{price.unit}</p>
+              </div>
+            ))}
+          </div>
+        </motion.section>
+      )}
+
       {/* Pickup Locations */}
       <motion.section initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 1 }} className="max-w-6xl w-full mx-auto mb-16 px-4 text-left">
-        <h2 className="text-3xl md:text-4xl font-semibold text-amber-400 mb-4 flex items-center gap-2"><FaMapMarkerAlt /> Nag Tibba Trek Pickup Locations</h2>
+        <h2 className="text-3xl md:text-4xl font-semibold text-amber-400 mb-4 flex items-center gap-2"><FaMapMarkerAlt /> {trekData.pickupHeading || "Pickup Locations"}</h2>
         <ul className="list-disc list-inside space-y-3 text-lg text-slate-300 leading-relaxed">
           {pickupLocations.map((item, index) => (
             <li key={index}><strong>{item.title}:</strong> {item.description}</li>
@@ -70,7 +96,7 @@ export default function TrekDetailsNagTibba({ trekData, highlights, pickupLocati
 
       {/* What's Included */}
       <motion.section initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 1, delay: 0.4 }} className="max-w-6xl w-full mx-auto mb-16 px-4 text-left">
-        <h2 className="text-3xl md:text-4xl font-semibold text-amber-400 mb-4">What’s Included</h2>
+        <h2 className="text-3xl md:text-4xl font-semibold text-amber-400 mb-4">What's Included</h2>
         <ul className="list-disc list-inside space-y-3 text-lg text-slate-300 leading-relaxed">
           {includedItems.map((item, index) => (<li key={index}>{item}</li>))}
         </ul>

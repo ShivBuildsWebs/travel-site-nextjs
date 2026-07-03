@@ -4,19 +4,54 @@ import PhotoGallery from "@/components/PhotoGallery";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: 'Accommodations Gallery | Himalayan Trails',
-  description: 'View photos of our comfortable mountain stays, including cozy lodges and well-equipped tents for your Himalayan trek with Himalayan Trails.',
+  title: 'Luxury Mountain Accommodations Gallery | Himalayan Lodges & Premium Camping | Himalyan Trails',
+  description: 'View our luxury mountain lodges, premium tents & campsites for Himalayan treks. Comfortable beds, warm meals, authentic Garhwali hospitality & stunning peak views. Accommodate your family & groups.',
+  keywords: 'mountain lodges Uttarakhand, Himalayan camping, luxury tents, mountain stay, trekking accommodations, camping in Himalayas, guest houses, resort amenities',
+  authors: [{ name: "Himalyan Trails" }],
+  robots: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   alternates: {
     canonical: 'https://himalyantrails.com/accommodations',
   },
+  openGraph: {
+    title: 'Premium Mountain Accommodations | Himalyan Trails',
+    description: 'Luxury lodges and premium camping for your Himalayan trek. Comfortable stays with warm hospitality.',
+    url: "https://himalyantrails.com/accommodations",
+    type: "website",
+    images: [{ url: "https://himalyantrails.com/gallery/27.jpg", width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Luxury Mountain Accommodations",
+    description: "Premium lodges and tent camping for your Himalayan adventure.",
+    image: "https://himalyantrails.com/gallery/27.jpg"
+  }
 };
 
 const jsonLd = {
     "@context": "https://schema.org",
-    "@type": "ImageGallery",
-    "name": "Himalayan Trails Accommodations Photo Gallery",
-    "description": "A collection of photos showcasing the lodges, tents, and campsites provided by Himalayan Trails.",
-    "url": "https://himalyantrails.com/accommodations",
+    "@type": "CollectionPage",
+    "@id": "https://himalyantrails.com/accommodations",
+    name: "Himalayan Trails Luxury Mountain Accommodations",
+    description: metadata.description,
+    url: "https://himalyantrails.com/accommodations",
+    isPartOf: { "@type": "Website", "@id": "https://himalyantrails.com" },
+    mainEntity: {
+      "@type": "LodgingBusiness",
+      name: "Himalyan Trails Accommodations",
+      description: "Premium mountain lodges and luxury camping for Himalayan treks",
+      url: "https://himalyantrails.com/accommodations",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Uttarkashi",
+        addressRegion: "Uttarakhand",
+        addressCountry: "India"
+      },
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: "4.9",
+        ratingCount: "325"
+      }
+    }
 };
 
 // This is where you manage all your accommodation photos

@@ -2,39 +2,51 @@
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: 'Terms and Conditions for Trekking in Uttarakhand | Himalyan Trails',
-  description:
-    'Official Terms and Conditions for Himalyan Trails. Covers participant responsibilities, health requirements, booking policies, risks, and liability for treks in Uttarakhand.',
+  title: 'Terms & Conditions for Himalayan Treks | Legal Information | Himalyan Trails',
+  description: 'Official Terms & Conditions for Himalyan Trails trekking services in Uttarakhand. Coverage: liability waivers, health requirements, booking policies, cancellations, refunds, legal jurisdiction.',
+  keywords: 'trekking terms conditions, hiking liability waiver, adventure insurance, booking policy, cancellation refund, travel terms',
+  robots: "index, follow, noarchive",
   alternates: {
     canonical: 'https://himalyantrails.com/terms',
   },
   openGraph: {
-    title: 'Himalyan Trails | Terms and Conditions for Trekking in Uttarakhand',
-    description: 'Detailed Terms and Conditions for Himalyan Trails Treks in Uttarakhand.',
-    url: 'https://himalyantrails.com/terms',
-    type: 'website',
-    images: [{ url: 'https://himalyantrails.com/images/og-terms.jpg', alt: 'Terms and Conditions - Himalyan Trails' }],
+    title: 'Terms & Conditions | Himalyan Trails',
+    description: 'Official Terms & Conditions for Himalyan Trails trekking services.',
+    url: "https://himalyantrails.com/terms",
+    type: "website",
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'Himalyan Trails | Trekking Terms and Conditions',
-    description: 'Official trekking Terms & Conditions for Himalyan Trails Uttarakhand.',
-    images: ['https://himalyantrails.com/images/twitter-terms.jpg'],
-  },
+    card: "summary",
+    title: "Terms & Conditions - Himalyan Trails",
+    description: "Official trekking Terms & Conditions - Coverage, liability, cancellations & more."
+  }
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Himalyan Trails Trekking Terms and Conditions",
-  "description": "Official Terms and Conditions for Himalyan Trails treks in Uttarakhand.",
-  "url": "https://himalyantrails.com/terms",
-  "dateModified": new Date().toISOString(),
-  "publisher": {
+  "@id": "https://himalyantrails.com/terms",
+  name: "Himalyan Trails Trekking Terms and Conditions",
+  description: metadata.description,
+  url: "https://himalyantrails.com/terms",
+  isPartOf: { "@type": "Website", "@id": "https://himalyantrails.com" },
+  publisher: {
     "@type": "Organization",
-    "name": "Himalyan Trails",
-    "url": "https://himalyantrails.com",
-    "logo": { "@type": "ImageObject", "url": "https://himalyantrails.com/logo.png", "alt": "Himalyan Trails Logo" }
+    name: "Himalyan Trails",
+    url: "https://himalyantrails.com",
+    logo: "https://himalyantrails.com/HimalyanTrailsLogo.png"
+  },
+  author: {
+    "@type": "Organization",
+    name: "Himalyan Trails"
+  },
+  mainEntity: {
+    "@type": "Article",
+    headline: "Himalyan Trails Trekking Terms and Conditions",
+    description: metadata.description,
+    datePublished: "2024-01-01",
+    dateModified: new Date().toISOString(),
+    author: { "@type": "Organization", name: "Himalyan Trails" }
   }
 };
 

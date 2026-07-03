@@ -7,7 +7,7 @@ import Link from 'next/link'; // ✅ Import Link for navigation
 
 const allTestimonials = [
     { quote: "The Nag Tibba trek with Himalayan Trails was absolutely breathtaking. Beautiful campsites and excellent support.", name: "Pooja S." },
-    { quote: "I've never felt more alive. Reaching Gangotri temple with Himalayan Trails was surreal.", name: "Ankit R." },
+    { quote: "The Ontar to Ghorapa route felt peaceful, personal, and beautifully guided by Himalayan Trails.", name: "Ankit R." },
     { quote: "Well-organized and unforgettable with Himalayan Trails. Already planning my next trek!", name: "Ravi M." },
     { quote: "Professional Himalayan Trails team and stunning views all along the trail.", name: "Neha K." },
     { quote: "Loved the peaceful campsites and delicious food provided by Himalayan Trails.", name: "Siddharth T." },

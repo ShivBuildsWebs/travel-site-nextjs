@@ -1,6 +1,4 @@
-// src/components/Footer.jsx
-
-import Link from 'next/link';
+import Link from "next/link";
 import { FaPhone, FaMapMarkerAlt, FaWhatsapp } from "react-icons/fa";
 
 export default function Footer() {
@@ -18,7 +16,7 @@ export default function Footer() {
       role="contentinfo"
       aria-label="Himalyan Trails Footer"
     >
-      <div className="max-w-6xl mx-auto px-4 py-10 flex flex-col md:flex-row justify-between items-center gap-8">
+      <div className="max-w-6xl mx-auto px-4 py-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
         {/* Brand */}
         <div className="text-center md:text-left">
           <h3 className="text-2xl font-bold text-amber-400 drop-shadow">
@@ -50,17 +48,14 @@ export default function Footer() {
 
         {/* Contact */}
         <address className="flex flex-col items-center md:items-end gap-3 text-slate-300 text-sm not-italic">
-          {/* ✅ First Phone Number */}
           <a href="tel:+918160907803" aria-label="Call Himalyan Trails" className="flex items-center gap-2 hover:scale-105 hover:text-amber-400 transition">
             <FaPhone className="text-amber-400" aria-hidden="true" />
             +91 81609 07803
           </a>
-          {/* ✅ Second Phone Number */}
           <a href="tel:+919913982835" aria-label="Call Himalyan Trails" className="flex items-center gap-2 hover:scale-105 hover:text-amber-400 transition">
             <FaPhone className="text-amber-400" aria-hidden="true" />
             +91 99139 82835
           </a>
-          {/* ✅ Updated WhatsApp Link */}
           <a
             href="https://wa.me/919879647742"
             target="_blank"
@@ -72,13 +67,13 @@ export default function Footer() {
             WhatsApp Chat
           </a>
           <a 
-            href="https://www.google.com/maps/search/?api=1&query=Uttarkashi,Uttarakhand" 
+            href="https://www.google.com/maps/search/?api=1&query=Ontar,Uttarakhand" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="flex items-center gap-2 hover:scale-105 hover:text-amber-400 transition"
           >
             <FaMapMarkerAlt className="text-amber-400" aria-hidden="true" />
-            <span>Uttarkashi, Uttarakhand</span>
+            <span>Ontar, Uttarakhand</span>
           </a>
         </address>
       </div>

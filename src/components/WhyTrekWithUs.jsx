@@ -16,7 +16,7 @@ const features = [
   {
     icon: FaCalendarCheck,
     title: "Post-COVID Safe Treks",
-    description: "Founded in 2021, Himalyan Trails ensures safe small-group trekking experiences post-pandemic across Nag Tibba, Gangotri, Kedarnath, and more.",
+    description: "Founded in 2021, Himalyan Trails ensures safe small-group trekking experiences post-pandemic across Nag Tibba, Ghorapa, Kedarnath, and more.",
   },
   {
     icon: FaUsers,
@@ -142,7 +142,7 @@ export default function WhyTrekWithUs() {
         </motion.h2>
 
         <p className="text-center text-slate-300 mb-12 max-w-2xl mx-auto">
-          Thousands trust <strong>Himalyan Trails</strong> for safe, personalized, and eco-friendly Himalayan treks. Since 2021, we’ve been making adventures like Nag Tibba, Gangotri, and Kedarnath unforgettable.
+          Thousands trust <strong>Himalyan Trails</strong> for safe, personalized, and eco-friendly Himalayan treks. Since 2021, we’ve been making adventures like Nag Tibba, Ghorapa, and Kedarnath unforgettable.
         </p>
 
         <div className="space-y-10">
